@@ -17,6 +17,10 @@
   <img src="assets/stack.svg" width="100%" alt="Арсенал: Go, gRPC, PostgreSQL, MongoDB, Redis, Kafka, RabbitMQ, Docker, Kubernetes">
 </p>
 
+<p align="center">
+  <img src="assets/lanterns.svg" width="100%" alt="Ночной обход: Цапля летит по календарю коммитов и зажигает фонарь в каждый день, когда был код">
+</p>
+
 <h3 align="center">章 · Главы</h3>
 
 | | Проект | О чём |
